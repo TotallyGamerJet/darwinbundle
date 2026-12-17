@@ -1,12 +1,12 @@
 module github.com/TotallyGamerJet/darwinbundle
 
-go 1.26.0
+go 1.27
 
 require (
 	github.com/anchore/quill v0.7.2-0.20261002101439-f01a6194b9b9
-	github.com/ebitengine/purego v0.11.1
-	github.com/konoui/lipo v0.10.0
-	software.sslmate.com/src/go-pkcs12 v0.7.3
+	github.com/ebitengine/purego v0.11.3
+	github.com/konoui/lipo v0.11.0
+	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
 
 require (
@@ -52,7 +52,6 @@ require (
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/hashicorp/go-multierror v1.1.1 // indirect
 	github.com/klauspost/compress v1.20.0 // indirect
-	github.com/konoui/go-qsort v0.1.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.3.0 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mattn/go-localereader v0.0.2-0.20220822084749-2491eb6c1c75 // indirect
